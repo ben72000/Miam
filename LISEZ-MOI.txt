@@ -1,0 +1,6 @@
+METTRE EN LIGNE
+1. Sur github.com/ben72000/Miam : Add file > Upload files
+2. Envoyer UNIQUEMENT le fichier index.html qui est à côté de ce texte (il remplace l'ancien)
+3. Commit changes, attendre 1 à 2 minutes, recharger https://ben72000.github.io/Miam/
+
+Le dossier code-source sert à faire évoluer l'app ; il n'est pas nécessaire en ligne.
