@@ -3,4 +3,8 @@ METTRE EN LIGNE
 2. Envoyer UNIQUEMENT le fichier index.html qui est à côté de ce texte (il remplace l'ancien)
 3. Commit changes, attendre 1 à 2 minutes, recharger https://ben72000.github.io/Miam/
 
+AVOIR LES PHOTOS DES PLATS
+Dans l'app : onglet Moi > Photos des plats > Choisir un ebook PDF (un ebook à la fois).
+Ne pas envoyer les PDF sur GitHub : le dépôt est public.
+
 Le dossier code-source sert à faire évoluer l'app ; il n'est pas nécessaire en ligne.
